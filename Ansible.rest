@@ -1,3 +1,17 @@
+
+![image](https://github.com/user-attachments/assets/ce8f345e-971e-4488-b5d2-c0dd1937d9df)
+
+
+
+
+
+
+
+
+
+
+
+
 ### Playbook Example: Install Apache on Ubuntu
 yaml
 Copy
